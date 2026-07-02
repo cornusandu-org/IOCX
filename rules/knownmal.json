@@ -1,0 +1,20 @@
+{
+    "Files": {
+        "Flappy Flap": {
+            "Hash": {
+                "sha256": ["4737503178b63fd2d2ec4ef06918c47fbe19a0bd0b291c0a2c47fa6a4e968add", "3f7c1eaec8220b7351b639f556ff866da687fa80c42580ce94d91ec8efffbd06"],
+                "md5": ["0fbf6eefad9c2ce956eafd65ca363c72", "8fa6bb48ec37c298f93b69a70a1c518f"]
+            },
+            "Filename": ["flappy flap.exe", "flappy flap game.zip"],
+            "Reason": [
+                "Author has no well-known coding experience.",
+                "The game was created with Game Maker studio."
+            ],
+            "Rules": [
+                "Community.SuspiciousAuthor",
+                "Community.SuspiciousHistory",
+                "Community.LowReputation"
+            ]
+        }
+    }
+}
